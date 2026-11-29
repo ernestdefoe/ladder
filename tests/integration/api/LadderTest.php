@@ -165,7 +165,7 @@ class LadderTest extends TestCase
 
         $twin = $this->save(1, ['name' => 'Twin', 'minPosts' => 5]);
         $this->assertSame(422, $twin->getStatusCode(), 'A threshold already taken');
-        $this->assertStringContainsString('min_posts_taken', (string) $twin->getBody(), 'In the ladder\'s own words');
+        $this->assertSame($this->trans('min_posts_taken', ['count' => 5]), json_decode((string) $twin->getBody(), true)['errors'][0]['detail'], 'In the ladder\'s own words');
         $this->assertSame(422, $this->save(1, ['name' => 'Bad', 'minPosts' => 60, 'color' => 'red; x'])->getStatusCode(), 'Not a colour');
         $this->assertSame(422, $this->save(1, ['groupId' => Group::ADMINISTRATOR_ID, 'minPosts' => 70])->getStatusCode(), 'A core group');
         $this->assertSame(422, $this->save(1, ['groupId' => 11, 'minPosts' => 80])->getStatusCode(), 'A group already on the ladder');
@@ -297,4 +297,9 @@ class LadderTest extends TestCase
         $this->assertSame(400, $this->send($this->request('GET', '/api/users', ['authenticatedAs' => 1])->withQueryParams(['sort' => 'ladderScore']))->getStatusCode(), 'The sort needs the filter');
     }
 
+    /** A message as the forum renders it: the raw key on Flarum 2.0 (no strings loaded in tests), the English sentence on 2.x (default-language fallback). */
+    private function trans(string $key, array $params = []): string
+    {
+        return $this->app()->getContainer()->make('translator')->trans('ernestdefoe-ladder.lib.errors.'.$key, $params);
+    }
 }

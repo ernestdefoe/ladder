@@ -97,6 +97,12 @@ class RenownTest extends TestCase
         ]));
 
         $this->assertSame(422, $response->getStatusCode());
-        $this->assertStringContainsString('min_level_invalid', (string) $response->getBody());
+        $this->assertSame($this->trans('min_level_invalid'), json_decode((string) $response->getBody(), true)['errors'][0]['detail']);
+    }
+
+    /** A message as the forum renders it: the raw key on Flarum 2.0 (no strings loaded in tests), the English sentence on 2.x (default-language fallback). */
+    private function trans(string $key, array $params = []): string
+    {
+        return $this->app()->getContainer()->make('translator')->trans('ernestdefoe-ladder.lib.errors.'.$key, $params);
     }
 }
