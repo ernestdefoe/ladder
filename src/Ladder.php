@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Ladder;
+namespace ErnestDefoe\Ladder;
 
-use Ernestdefoe\Ladder\Notification\PromotedBlueprint;
+use ErnestDefoe\Ladder\Notification\PromotedBlueprint;
 use Flarum\Extension\ExtensionManager;
 use Flarum\Group\Group;
 use Flarum\Notification\NotificationSyncer;

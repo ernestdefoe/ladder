@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Api;
+namespace ErnestDefoe\Ladder\Api;
 
 use Flarum\Api\Context;
 use Flarum\Api\Sort\SortColumn;

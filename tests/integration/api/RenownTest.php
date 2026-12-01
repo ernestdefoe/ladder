@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Tests\integration\api;
+namespace ErnestDefoe\Ladder\Tests\integration\api;
 
 use ErnestDefoe\Renown\Curve;
 use ErnestDefoe\Renown\Ledger;

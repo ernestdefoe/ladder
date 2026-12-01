@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Api;
+namespace ErnestDefoe\Ladder\Api;
 
-use Ernestdefoe\Ladder\Rung;
-use Ernestdefoe\Ladder\RungImages;
+use ErnestDefoe\Ladder\Rung;
+use ErnestDefoe\Ladder\RungImages;
 use Flarum\Foundation\ValidationException;
 use Flarum\Http\RequestUtil;
 use Flarum\Locale\TranslatorInterface;

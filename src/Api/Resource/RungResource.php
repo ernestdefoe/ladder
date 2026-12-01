@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Api\Resource;
+namespace ErnestDefoe\Ladder\Api\Resource;
 
-use Ernestdefoe\Ladder\InheritPermissions;
-use Ernestdefoe\Ladder\Ladder;
-use Ernestdefoe\Ladder\Rung;
-use Ernestdefoe\Ladder\RungImages;
+use ErnestDefoe\Ladder\InheritPermissions;
+use ErnestDefoe\Ladder\Ladder;
+use ErnestDefoe\Ladder\Rung;
+use ErnestDefoe\Ladder\RungImages;
 use Flarum\Api\Context;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\AbstractDatabaseResource;

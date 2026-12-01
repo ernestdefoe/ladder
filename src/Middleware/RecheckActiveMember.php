@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Middleware;
+namespace ErnestDefoe\Ladder\Middleware;
 
-use Ernestdefoe\Ladder\Ladder;
+use ErnestDefoe\Ladder\Ladder;
 use Flarum\Http\RequestUtil;
 use Illuminate\Contracts\Cache\Repository as Cache;
 use Psr\Http\Message\ResponseInterface;

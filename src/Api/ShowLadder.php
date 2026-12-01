@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Api;
+namespace ErnestDefoe\Ladder\Api;
 
-use Ernestdefoe\Ladder\LadderPayload;
+use ErnestDefoe\Ladder\LadderPayload;
 use Flarum\Http\RequestUtil;
 use Laminas\Diactoros\Response\JsonResponse;
 use Psr\Http\Message\ResponseInterface;

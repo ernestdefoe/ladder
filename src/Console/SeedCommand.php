@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Console;
+namespace ErnestDefoe\Ladder\Console;
 
-use Ernestdefoe\Ladder\InheritPermissions;
-use Ernestdefoe\Ladder\Ladder;
-use Ernestdefoe\Ladder\Rung;
+use ErnestDefoe\Ladder\InheritPermissions;
+use ErnestDefoe\Ladder\Ladder;
+use ErnestDefoe\Ladder\Rung;
 use Flarum\Console\AbstractCommand;
 use Flarum\Group\Group;
 use Illuminate\Contracts\Cache\Repository as Cache;

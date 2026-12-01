@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Tests\integration;
+namespace ErnestDefoe\Ladder\Tests\integration;
 
 /**
  * antoinefr/flarum-ext-money's own migration adds a NOT NULL `money` column

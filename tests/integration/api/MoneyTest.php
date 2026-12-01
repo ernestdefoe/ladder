@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Tests\integration\api;
+namespace ErnestDefoe\Ladder\Tests\integration\api;
 
 use AntoineFr\Money\Event\MoneyUpdated;
 use Flarum\Group\Group;
@@ -14,7 +14,7 @@ use PHPUnit\Framework\Attributes\Test;
 /** Ranks by a member's balance from antoinefr/flarum-ext-money: "1000 money makes you VIP". */
 class MoneyTest extends TestCase
 {
-    use \Ernestdefoe\Ladder\Tests\integration\MoneyMigration;
+    use \ErnestDefoe\Ladder\Tests\integration\MoneyMigration;
     use RetrievesAuthorizedUsers;
 
     protected function setUp(): void

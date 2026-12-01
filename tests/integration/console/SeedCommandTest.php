@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Tests\integration\console;
+namespace ErnestDefoe\Ladder\Tests\integration\console;
 
 use Flarum\Notification\Notification;
 use Flarum\Testing\integration\ConsoleTestCase;
@@ -15,7 +15,7 @@ use PHPUnit\Framework\Attributes\Test;
  */
 class SeedCommandTest extends ConsoleTestCase
 {
-    use \Ernestdefoe\Ladder\Tests\integration\MoneyMigration;
+    use \ErnestDefoe\Ladder\Tests\integration\MoneyMigration;
     use RetrievesAuthorizedUsers;
 
     private string $file = '';

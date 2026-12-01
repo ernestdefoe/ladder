@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Notification;
+namespace ErnestDefoe\Ladder\Notification;
 
 use Flarum\Database\AbstractModel;
 use Flarum\Group\Group;

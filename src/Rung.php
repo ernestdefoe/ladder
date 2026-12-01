@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Ladder;
+namespace ErnestDefoe\Ladder;
 
 use Flarum\Database\AbstractModel;
 use Flarum\Group\Group;

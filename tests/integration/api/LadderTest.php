@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Tests\integration\api;
+namespace ErnestDefoe\Ladder\Tests\integration\api;
 
 use Carbon\Carbon;
 use Flarum\Discussion\Discussion;
@@ -219,7 +219,7 @@ class LadderTest extends TestCase
 
         // Flarum's default sync queue runs the job on the spot. Outside points
         // mode it stands down and touches nobody.
-        $this->app()->getContainer()->make(\Illuminate\Contracts\Queue\Queue::class)->push(new \Ernestdefoe\Ladder\Job\SyncLadder());
+        $this->app()->getContainer()->make(\Illuminate\Contracts\Queue\Queue::class)->push(new \ErnestDefoe\Ladder\Job\SyncLadder());
 
         $this->assertSame($before, $this->groupsOf(3));
     }

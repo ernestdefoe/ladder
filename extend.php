@@ -10,14 +10,14 @@
  * left alone.
  */
 
-use Ernestdefoe\Ladder\Api;
-use Ernestdefoe\Ladder\Console\SeedCommand;
-use Ernestdefoe\Ladder\Console\SyncCommand;
-use Ernestdefoe\Ladder\InheritPermissions;
-use Ernestdefoe\Ladder\Listener\RankMember;
-use Ernestdefoe\Ladder\Middleware\RecheckActiveMember;
-use Ernestdefoe\Ladder\Notification\PromotedBlueprint;
-use Ernestdefoe\Ladder\Search;
+use ErnestDefoe\Ladder\Api;
+use ErnestDefoe\Ladder\Console\SeedCommand;
+use ErnestDefoe\Ladder\Console\SyncCommand;
+use ErnestDefoe\Ladder\InheritPermissions;
+use ErnestDefoe\Ladder\Listener\RankMember;
+use ErnestDefoe\Ladder\Middleware\RecheckActiveMember;
+use ErnestDefoe\Ladder\Notification\PromotedBlueprint;
+use ErnestDefoe\Ladder\Search;
 use Flarum\Api\Resource\UserResource;
 use Flarum\Extend;
 use Flarum\Search\Database\DatabaseSearchDriver;

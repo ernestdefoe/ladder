@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Api;
+namespace ErnestDefoe\Ladder\Api;
 
-use Ernestdefoe\Ladder\Ladder;
+use ErnestDefoe\Ladder\Ladder;
 use Flarum\Http\RequestUtil;
 use Flarum\User\User;
 use Illuminate\Support\Arr;

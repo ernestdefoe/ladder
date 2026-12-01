@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Job;
+namespace ErnestDefoe\Ladder\Job;
 
-use Ernestdefoe\Ladder\Ladder;
+use ErnestDefoe\Ladder\Ladder;
 use Flarum\Queue\AbstractJob;
 
 /**

@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Ladder;
+namespace ErnestDefoe\Ladder;
 
 use Illuminate\Contracts\Filesystem\Cloud;
 use Illuminate\Contracts\Filesystem\Factory;

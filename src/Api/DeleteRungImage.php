@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Api;
+namespace ErnestDefoe\Ladder\Api;
 
-use Ernestdefoe\Ladder\Rung;
-use Ernestdefoe\Ladder\RungImages;
+use ErnestDefoe\Ladder\Rung;
+use ErnestDefoe\Ladder\RungImages;
 use Flarum\Http\RequestUtil;
 use Illuminate\Support\Arr;
 use Laminas\Diactoros\Response\EmptyResponse;

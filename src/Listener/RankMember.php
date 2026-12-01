@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Listener;
+namespace ErnestDefoe\Ladder\Listener;
 
-use Ernestdefoe\Ladder\Job\SyncLadder;
-use Ernestdefoe\Ladder\Ladder;
+use ErnestDefoe\Ladder\Job\SyncLadder;
+use ErnestDefoe\Ladder\Ladder;
 use Flarum\Post\Event\Deleted as PostDeleted;
 use Flarum\Post\Event\Posted;
 use Flarum\User\Event\Registered;

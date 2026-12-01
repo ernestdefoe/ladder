@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Console;
+namespace ErnestDefoe\Ladder\Console;
 
-use Ernestdefoe\Ladder\Ladder;
+use ErnestDefoe\Ladder\Ladder;
 use Flarum\Console\AbstractCommand;
 
 /**

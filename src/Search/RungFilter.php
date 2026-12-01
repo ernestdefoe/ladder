@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Ladder\Search;
+namespace ErnestDefoe\Ladder\Search;
 
-use Ernestdefoe\Ladder\Ladder;
-use Ernestdefoe\Ladder\Rung;
+use ErnestDefoe\Ladder\Ladder;
+use ErnestDefoe\Ladder\Rung;
 use Flarum\Search\Database\DatabaseSearchState;
 use Flarum\Search\Filter\FilterInterface;
 use Flarum\Search\SearchState;
