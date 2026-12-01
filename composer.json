@@ -50,7 +50,12 @@
                 "fof-gamification",
                 "antoinefr-money",
                 "ernestdefoe-renown",
-                "flarum-approval"
+                "flarum-approval",
+                "huseyinfiliz/leaderboard",
+                "fof/gamification",
+                "antoinefr/flarum-ext-money",
+                "ernestdefoe/renown",
+                "flarum/approval"
             ]
         }
     },
