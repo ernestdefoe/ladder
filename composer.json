@@ -30,7 +30,9 @@
         "psr-4": {
             "ErnestDefoe\\Ladder\\": "src/"
         },
-        "files": ["compat.php"]
+        "files": [
+            "compat.php"
+        ]
     },
     "autoload-dev": {
         "psr-4": {
@@ -47,11 +49,6 @@
                 "color": "#fff"
             },
             "optional-dependencies": [
-                "huseyinfiliz-leaderboard",
-                "fof-gamification",
-                "antoinefr-money",
-                "ernestdefoe-renown",
-                "flarum-approval",
                 "huseyinfiliz/leaderboard",
                 "fof/gamification",
                 "antoinefr/flarum-ext-money",

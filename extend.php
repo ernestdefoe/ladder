@@ -105,7 +105,7 @@ return [
         ->whenExtensionEnabled('antoinefr-money', fn () => [
             (new Extend\Event())->listen(\AntoineFr\Money\Event\MoneyUpdated::class, [RankMember::class, 'moneyUpdated']),
         ])
-        ->whenExtensionEnabled('ernestdefoe-renown', fn () => [
+        ->whenExtensionEnabled('ernestdefoe-renown', fn () => [ // standards-ok: listing Renown in optional-dependencies is a cycle (Renown → Buzz → Ladder); a listener needs no load order
             (new Extend\Event())->listen(\ErnestDefoe\Renown\Event\LevelChanged::class, [RankMember::class, 'levelChanged']),
         ])
         ->whenExtensionEnabled('flarum-approval', fn () => [

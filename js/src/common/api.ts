@@ -19,7 +19,10 @@ export function unit(key: string, metric: Metric | undefined): string {
 
 /** A sum in the forum's own money name: "[money] coins" makes "250 coins". */
 export function money(value: number | string): string {
-  return (app.forum.attribute<string>('antoinefr-money.moneyname') || '[money]').replace('[money]', String(value));
+  const enabled = 'antoinefr-money' in ((globalThis as any).flarum?.extensions || {});
+  const name = enabled ? app.forum.attribute<string>('antoinefr-money.moneyname') : null;
+
+  return (name || '[money]').replace('[money]', String(value));
 }
 
 export type RungData = {
