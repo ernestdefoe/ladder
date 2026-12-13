@@ -60,11 +60,11 @@ never touched.
 
 ```bash
 composer require ernestdefoe/ladder
-php flarum migrate
+php flarum extension:enable ernestdefoe-ladder
 php flarum cache:clear
 ```
 
-Enable **Ladder** in the admin panel, then add your rungs.
+Enabling runs its migrations; you can also enable **Ladder** in the admin panel instead of with the command. Then add your rungs.
 
 ### Updating
 
@@ -142,7 +142,7 @@ glowing on that colour, and the posts it takes underneath.
   your own profile). Members kept off the ladder show nothing.
 - **Click a rank's member count** on the Ranks page to see who holds it,
   highest count first. It's offered to whoever may list members at all (the
-  same *Search users* permission as Flarum's own member list), so a forum that
+  same *Search users* permission that core's user search uses), so a forum that
   keeps its membership private stays private.
 
 ## Ranking by points, money or Renown level instead of posts
