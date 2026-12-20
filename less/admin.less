@@ -26,7 +26,7 @@
   border-radius: var(--border-radius);
   background: var(--body-bg);
   color: var(--text-color);
-  text-align: left;
+  text-align: start;
   cursor: pointer;
   transition: background 0.15s, border-color 0.15s;
 
@@ -47,14 +47,14 @@
 
 .LadderEditor-range {
   min-width: 110px;
-  text-align: right;
+  text-align: end;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 
 .LadderEditor-members {
   min-width: 96px;
-  text-align: right;
+  text-align: end;
   color: var(--muted-color);
   font-size: 12px;
   white-space: nowrap;
@@ -145,7 +145,7 @@
 }
 
 .LadderRungModal-delete {
-  margin-left: auto;
+  margin-inline-start: auto;
 }
 
 .LadderRungModal .Form-controls {

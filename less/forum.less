@@ -66,7 +66,7 @@
   align-items: center;
   gap: 14px;
   padding: 12px 14px;
-  border-left: 3px solid var(--ladder-color, var(--control-bg));
+  border-inline-start: 3px solid var(--ladder-color, var(--control-bg));
   border-radius: var(--border-radius);
 
   & + & {
@@ -126,7 +126,7 @@
   flex-direction: column;
   align-items: flex-end;
   flex-shrink: 0;
-  text-align: right;
+  text-align: end;
 }
 
 .LadderRanks-range {
@@ -215,7 +215,7 @@
   margin-top: 16px;
   padding: 14px;
   border-radius: var(--border-radius);
-  border-left: 3px solid var(--ladder-color, var(--control-bg));
+  border-inline-start: 3px solid var(--ladder-color, var(--control-bg));
   background: var(--control-bg);
   list-style: none;
 
@@ -282,9 +282,9 @@
     flex-direction: row;
     gap: 10px;
     width: 100%;
-    padding-left: 42px;
+    padding-inline-start: 42px;
     align-items: baseline;
-    text-align: left;
+    text-align: start;
   }
 }
 
@@ -302,4 +302,9 @@
   .LadderBanner {
     margin-bottom: 0;
   }
+}
+
+// Right-to-left: the members chevron points the reading direction.
+.LadderRanks-members--link:dir(rtl) .fa-chevron-right {
+  transform: scaleX(-1);
 }
